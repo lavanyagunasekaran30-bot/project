@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scroll Canvas Animation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <span id="loading-text">Loading 0%</span>
+  </div>
+
+  <!-- Scroll Wrapper -->
+  <section class="scroll-wrapper">
+
+    <!-- Sticky Canvas -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Optional Text Overlay -->
+    <div class="text-overlay">
+      <h1 class="fade-text">Scroll-Driven Animation</h1>
+    </div>
+
+  </section>
+
+  <!-- Extra content after animation -->
+  <section class="after-content">
+    <h2>Normal scrolling continues here</h2>
+    <p>This content appears after the animation finishes.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
